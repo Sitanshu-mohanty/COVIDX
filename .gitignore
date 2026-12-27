@@ -1,0 +1,17 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+.vscode/
+.idea/
+
+# Dataset (downloaded from Kaggle by the notebook)
+data/
+*CT Scans*/
+
+# Training outputs, except the final trained model
+outputs/*
+!outputs/checkpoints/
+outputs/checkpoints/*
+!outputs/checkpoints/mobilenet_v3_large.pth

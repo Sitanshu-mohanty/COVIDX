@@ -1,0 +1,8 @@
+# Colab already has these. For a local run: pip install -r requirements.txt
+torch
+torchvision
+numpy
+matplotlib
+pillow
+kagglehub
+jupyter
